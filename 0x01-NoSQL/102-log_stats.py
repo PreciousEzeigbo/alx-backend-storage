@@ -4,6 +4,8 @@
 from pymongo import MongoClient
 
 
+import utils.transport
+import utils.session
 def print_nginx_request_logs(nginx_collection):
     '''Prints stats about Nginx request logs.
     '''
